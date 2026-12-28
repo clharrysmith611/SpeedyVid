@@ -1,0 +1,48 @@
+# Visual Studio user and cache files
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.VC.db
+*.VC.opendb
+ipch/
+
+# Build output
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Ww]in32/
+[Aa][Rr][Mm]64/
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+
+# Compiler and linker intermediates
+*.obj
+*.iobj
+*.ipdb
+*.pdb
+*.ilk
+*.idb
+*.exp
+*.lib
+*.res
+*.pch
+*.tlog
+*.lastbuildstate
+*.recipe
+*.log
+*.dt.d.json
+*.dt.module.json
+*.dt.module.json.command
+*.FileListAbsolute.txt
+
+# Binaries (published through GitHub Releases instead)
+*.exe
+*.dll
+*.zip
+
+# Tooling
+vcpkg_installed/

@@ -1,0 +1,14 @@
+# Normalize text files in the repository; Visual Studio files keep CRLF on checkout.
+* text=auto
+
+*.sln       text eol=crlf
+*.vcxproj   text eol=crlf
+*.filters   text eol=crlf
+*.cpp       text eol=crlf
+*.h         text eol=crlf
+
+# Resource scripts are UTF-16; store them untouched.
+*.rc        -text
+*.ico       binary
+*.png       binary
+*.exe       binary

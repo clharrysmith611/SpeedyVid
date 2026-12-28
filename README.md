@@ -92,6 +92,10 @@ cheaply as possible.
 1. Download `SpeedyVid.exe` from the [latest release](https://github.com/clharrysmith611/SpeedyVid/releases/latest).
 2. Put it anywhere you like and run it. No installation is required.
 
+> **"Windows protected your PC" warning:** `SpeedyVid.exe` is not digitally signed, so Microsoft
+> Defender SmartScreen may show this message the first time you run it. Click **More info → Run anyway**
+> to start it. If you prefer, you can [build it yourself from source](#building-from-source) instead.
+
 > **Note:** Windows may ask for permission to use the camera/microphone. Make sure
 > *Settings → Privacy & security → Camera* (and *Microphone*) allow desktop apps access, otherwise
 > the device will not open.
@@ -221,6 +225,7 @@ SpeedyVid/
 
 | Problem | Suggestion |
 |---------|------------|
+| "Windows protected your PC" on first launch | The executable is unsigned. Click **More info → Run anyway**. |
 | Black window / "device in use" | Close other apps (OBS, Camera, Teams, browser tabs) that may hold the device. Some drivers allow only one open instance. |
 | "The selected format cannot be displayed" | Choose a different encoder or resolution in *Device → Settings*. |
 | Audio is out of sync | Increase **Video delay** in *Device → Settings* until lips match. Useful for Bluetooth headphones and AV receivers. |
